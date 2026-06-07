@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shailesh Parmar – MLA Danilimda | Official AI Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi&family=DM+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="topbar-inner">
+      <span class="topbar-flag">🇮🇳</span>
+      <span>Indian National Congress · Gujarat Pradesh</span>
+      <span class="topbar-sep">|</span>
+      <span>Danilimda Constituency · Ahmedabad</span>
+      <span class="topbar-right">Since 2007 · Serving with Dedication</span>
+    </div>
+  </div>
+
+  <!-- TRICOLOR STRIP -->
+  <div class="tricolor">
+    <div class="tc-saffron"></div>
+    <div class="tc-white"><div class="ashoka-wheel">☸</div></div>
+    <div class="tc-green"></div>
+  </div>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-bg-circles"></div>
+    <div class="hero-inner">
+
+      <!-- LEFT: Photo + Name -->
+      <div class="hero-left">
+        <div class="photo-frame">
+          <img
+            src="https://prsindia.org/files/mlatrack/gujarat/14/mla_images/Shailesh%20Manharbhai%20Parmar.jpg"
+            alt="Shailesh Parmar MLA"
+            class="mla-photo"
+            onerror="this.style.display='none';document.getElementById('photo-fallback').style.display='flex';"
+          />
+          <div class="photo-fallback" id="photo-fallback">SP</div>
+          <div class="photo-badge">INC</div>
+        </div>
+        <div class="hero-text">
+          <div class="hero-gujarati">શૈલેષ મનહરભાઈ પરમાર</div>
+          <div class="hero-name">Shailesh Parmar</div>
+          <div class="hero-role">
+            <i class="ti ti-map-pin"></i>
+            MLA · Danilimda (SC Reserved) · Ahmedabad
+          </div>
+          <div class="hero-tags">
+            <span class="tag tag-inc"><i class="ti ti-brand-github" style="display:none"></i>Indian National Congress</span>
+            <span class="tag tag-win">4× Elected MLA</span>
+            <span class="tag tag-dep">Deputy Speaker Candidate 2026</span>
+          </div>
+          <div class="hero-contact">
+            <a href="tel:9825029992" class="hc-btn"><i class="ti ti-phone"></i> 9825029992</a>
+            <a href="https://www.facebook.com/ShriShaileshParmar/" target="_blank" class="hc-btn"><i class="ti ti-brand-facebook"></i> Facebook</a>
+            <a href="https://www.instagram.com/shaileshparmar_mla/" target="_blank" class="hc-btn"><i class="ti ti-brand-instagram"></i> Instagram</a>
+            <a href="https://x.com/shaileshpmla" target="_blank" class="hc-btn"><i class="ti ti-brand-twitter"></i> X / Twitter</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT: Stats -->
+      <div class="hero-right">
+        <div class="stat-card">
+          <div class="stat-icon">🗳️</div>
+          <div class="stat-n">2007</div>
+          <div class="stat-l">First Elected</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">🏆</div>
+          <div class="stat-n">13,525</div>
+          <div class="stat-l">Win Margin 2022</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">📋</div>
+          <div class="stat-n">92.9%</div>
+          <div class="stat-l">Assembly Attendance</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">🗣️</div>
+          <div class="stat-n">125</div>
+          <div class="stat-l">Debates Participated</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- QUICK TOPICS -->
+  <div class="topics-bar">
+    <div class="topics-inner">
+      <button class="topic" onclick="quickTopic('Book Appointment')">
+        <i class="ti ti-calendar-event"></i><span>Appointment</span>
+      </button>
+      <button class="topic" onclick="quickTopic('Report a Problem')">
+        <i class="ti ti-alert-triangle"></i><span>Report Problem</span>
+      </button>
+      <button class="topic" onclick="openDrawer('amc')">
+        <i class="ti ti-building-community"></i><span>AMC Services</span>
+      </button>
+      <button class="topic" onclick="openDrawer('about')">
+        <i class="ti ti-user-circle"></i><span>About MLA</span>
+      </button>
+      <button class="topic" onclick="openDrawer('schemes')">
+        <i class="ti ti-star"></i><span>Gov. Schemes</span>
+      </button>
+      <button class="topic" onclick="openDrawer('work')">
+        <i class="ti ti-tool"></i><span>Dev. Work</span>
+      </button>
+      <button class="topic" onclick="openDrawer('documents')">
+        <i class="ti ti-id"></i><span>ID &amp; Docs</span>
+      </button>
+      <button class="topic" onclick="openDrawer('contact')">
+        <i class="ti ti-phone"></i><span>Contact</span>
+      </button>
+      <button class="topic" onclick="openDrawer('election')">
+        <i class="ti ti-trophy"></i><span>Election</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- MAIN LAYOUT -->
+  <div class="main-layout">
+
+    <!-- CHAT SECTION -->
+    <div class="chat-section">
+      <div class="chat-wrap">
+        <div class="chat-header">
+          <div class="ch-photo-wrap">
+            <img
+              src="https://prsindia.org/files/mlatrack/gujarat/14/mla_images/Shailesh%20Manharbhai%20Parmar.jpg"
+              alt="SP"
+              class="ch-photo"
+              onerror="this.style.display='none';document.getElementById('ch-fallback').style.display='flex';"
+            />
+            <div class="ch-fallback" id="ch-fallback">SP</div>
+            <div class="ch-online"></div>
+          </div>
+          <div class="ch-info">
+            <div class="ch-name">Shailesh Parmar · Official AI Assistant</div>
+            <div class="ch-sub">Online · Replies instantly in English &amp; Gujarati</div>
+          </div>
+          <div class="ch-badge">
+            <span class="inc-dot"></span> INC Gujarat
+          </div>
+        </div>
+
+        <div class="messages" id="msgs"></div>
+
+        <div class="chat-footer">
+          <div class="input-wrap">
+            <input type="text" id="inp" placeholder="અહીં લખો · Type in English or Gujarati..."/>
+            <button class="send-btn" onclick="handleSend()" aria-label="Send">
+              <i class="ti ti-send"></i>
+            </button>
+          </div>
+          <div class="footer-note">Official assistant · Powered by AI · Available 24×7</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+      <div class="side-card">
+        <div class="side-title"><i class="ti ti-user"></i> Quick Profile</div>
+        <div class="side-rows">
+          <div class="side-row"><span class="sl">Party</span><span class="sv">Indian National Congress</span></div>
+          <div class="side-row"><span class="sl">Seat</span><span class="sv">Danilimda (SC), Ahmedabad</span></div>
+          <div class="side-row"><span class="sl">Born</span><span class="sv">26 June 1969</span></div>
+          <div class="side-row"><span class="sl">Education</span><span class="sv">Graduate</span></div>
+          <div class="side-row"><span class="sl">MLA since</span><span class="sv">2007 (4 terms)</span></div>
+          <div class="side-row"><span class="sl">Phone</span><span class="sv"><a href="tel:9825029992">9825029992</a></span></div>
+        </div>
+      </div>
+      <div class="side-card">
+        <div class="side-title"><i class="ti ti-trophy"></i> Election Track</div>
+        <div class="election-track">
+          <div class="et-row win"><span class="et-yr">2022</span><span class="et-con">Danilimda</span><span class="et-res won">Won ✓</span></div>
+          <div class="et-row win"><span class="et-yr">2017</span><span class="et-con">Danilimda</span><span class="et-res won">Won ✓</span></div>
+          <div class="et-row win"><span class="et-yr">2012</span><span class="et-con">Danilimda</span><span class="et-res won">Won ✓</span></div>
+          <div class="et-row win"><span class="et-yr">2007</span><span class="et-con">Shaher Kotda</span><span class="et-res won">Won ✓</span></div>
+        </div>
+      </div>
+      <div class="side-card">
+        <div class="side-title"><i class="ti ti-link"></i> Social Media</div>
+        <a href="https://www.facebook.com/ShriShaileshParmar/" target="_blank" class="social-btn fb">
+          <i class="ti ti-brand-facebook"></i> Facebook · 9,200+ Likes
+        </a>
+        <a href="https://www.instagram.com/shaileshparmar_mla/" target="_blank" class="social-btn ig">
+          <i class="ti ti-brand-instagram"></i> @shaileshparmar_mla
+        </a>
+        <a href="https://x.com/shaileshpmla" target="_blank" class="social-btn tw">
+          <i class="ti ti-brand-twitter"></i> @shaileshpMLA
+        </a>
+        <a href="https://wa.me/919825029992" target="_blank" class="social-btn wa">
+          <i class="ti ti-brand-whatsapp"></i> WhatsApp Office
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- PAGE FOOTER -->
+  <div class="page-footer">
+    <div class="pf-inner">
+      <span>✊ Official Digital Platform of Shri Shailesh Parmar, MLA Danilimda</span>
+      <span class="pf-sep">·</span>
+      <span>Indian National Congress · Gujarat</span>
+      <span class="pf-sep">·</span>
+      <span>Serving since 2007</span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- INFO DRAWER PANEL                                  -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <div class="drawer-overlay" id="drawerOverlay" onclick="closeDrawer()"></div>
+
+  <div class="drawer" id="mainDrawer">
+    <div class="drawer-head" id="drawerHead">
+      <div class="drawer-icon" id="drawerIcon">📋</div>
+      <div>
+        <div class="drawer-title" id="drawerTitle">Information</div>
+        <div class="drawer-sub" id="drawerSub">Details</div>
+      </div>
+      <button class="drawer-close" onclick="closeDrawer()">✕</button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+    <div class="drawer-foot" id="drawerFoot"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
